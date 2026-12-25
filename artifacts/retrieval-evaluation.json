@@ -1,0 +1,446 @@
+[
+  {
+    "question": "How many examples are in the training split?",
+    "expected_page": 1,
+    "answer_phrase": "640",
+    "retrieval": {
+      "350": {
+        "pages": [
+          1,
+          1,
+          4,
+          6
+        ],
+        "scores": [
+          0.6499,
+          0.5426,
+          0.318,
+          0.2552
+        ],
+        "answer_in_passages": true
+      },
+      "800": {
+        "pages": [
+          1,
+          4,
+          6,
+          2
+        ],
+        "scores": [
+          0.5615,
+          0.3131,
+          0.2282,
+          0.1957
+        ],
+        "answer_in_passages": true
+      }
+    },
+    "answer": {
+      "answer": "The training split has 640 examples and the validation split has 160.",
+      "pages": [
+        1
+      ],
+      "score": 0.6837583780288696,
+      "model_proposal": "800"
+    }
+  },
+  {
+    "question": "What is overfitting?",
+    "expected_page": 1,
+    "answer_phrase": "details of the training examples",
+    "retrieval": {
+      "350": {
+        "pages": [
+          1,
+          1,
+          6,
+          2
+        ],
+        "scores": [
+          0.452,
+          0.2169,
+          0.1286,
+          0.1032
+        ],
+        "answer_in_passages": true
+      },
+      "800": {
+        "pages": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "scores": [
+          0.4069,
+          0.1348,
+          0.1056,
+          0.0937
+        ],
+        "answer_in_passages": true
+      }
+    },
+    "answer": {
+      "answer": "Overfitting occurs when a model learns details of the training examples that do not transfer well.",
+      "pages": [
+        1
+      ],
+      "score": 0.7538049221038818,
+      "model_proposal": "training examples that do not transfer well"
+    }
+  },
+  {
+    "question": "How many dimensions does the classroom MiniLM encoder produce?",
+    "expected_page": 2,
+    "answer_phrase": "384",
+    "retrieval": {
+      "350": {
+        "pages": [
+          2,
+          4,
+          5,
+          1
+        ],
+        "scores": [
+          0.5957,
+          0.3153,
+          0.2535,
+          0.2396
+        ],
+        "answer_in_passages": true
+      },
+      "800": {
+        "pages": [
+          2,
+          4,
+          1,
+          5
+        ],
+        "scores": [
+          0.3664,
+          0.3015,
+          0.2155,
+          0.1735
+        ],
+        "answer_in_passages": true
+      }
+    },
+    "answer": {
+      "answer": "The classroom MiniLM encoder produces vectors with 384 dimensions.",
+      "pages": [
+        2
+      ],
+      "score": 0.8246171474456787,
+      "model_proposal": "384"
+    }
+  },
+  {
+    "question": "For unit vectors, what does cosine similarity equal?",
+    "expected_page": 3,
+    "answer_phrase": "dot product",
+    "retrieval": {
+      "350": {
+        "pages": [
+          3,
+          2,
+          2,
+          3
+        ],
+        "scores": [
+          0.849,
+          0.5559,
+          0.3127,
+          0.2742
+        ],
+        "answer_in_passages": true
+      },
+      "800": {
+        "pages": [
+          3,
+          2,
+          4,
+          6
+        ],
+        "scores": [
+          0.7776,
+          0.3489,
+          0.1167,
+          0.1079
+        ],
+        "answer_in_passages": true
+      }
+    },
+    "answer": {
+      "answer": "For unit vectors, cosine similarity equals their dot product.",
+      "pages": [
+        3
+      ],
+      "score": 0.943221926689148,
+      "model_proposal": "dot product"
+    }
+  },
+  {
+    "question": "How many passages does the retrieval exercise return?",
+    "expected_page": 3,
+    "answer_phrase": "four passages",
+    "retrieval": {
+      "350": {
+        "pages": [
+          6,
+          6,
+          5,
+          3
+        ],
+        "scores": [
+          0.6522,
+          0.4006,
+          0.3689,
+          0.3659
+        ],
+        "answer_in_passages": false
+      },
+      "800": {
+        "pages": [
+          6,
+          5,
+          3,
+          1
+        ],
+        "scores": [
+          0.609,
+          0.3565,
+          0.306,
+          0.293
+        ],
+        "answer_in_passages": true
+      }
+    },
+    "answer": {
+      "answer": "The Meridian retrieval exercise returns the top four passages for each question.",
+      "pages": [
+        3
+      ],
+      "score": 0.6262283325195312,
+      "model_proposal": "four"
+    }
+  },
+  {
+    "question": "What chunk sizes are compared?",
+    "expected_page": 4,
+    "answer_phrase": "350 and 800",
+    "retrieval": {
+      "350": {
+        "pages": [
+          4,
+          6,
+          4,
+          1
+        ],
+        "scores": [
+          0.6173,
+          0.4403,
+          0.3225,
+          0.2393
+        ],
+        "answer_in_passages": true
+      },
+      "800": {
+        "pages": [
+          4,
+          6,
+          3,
+          2
+        ],
+        "scores": [
+          0.6037,
+          0.2159,
+          0.1467,
+          0.1371
+        ],
+        "answer_in_passages": true
+      }
+    },
+    "answer": {
+      "answer": "The classroom comparison uses chunk sizes of 350 and 800 characters with overlaps of 60 and 120 characters respectively.",
+      "pages": [
+        4
+      ],
+      "score": 0.5857740640640259,
+      "model_proposal": "350"
+    }
+  },
+  {
+    "question": "What message does the assistant return when evidence is insufficient?",
+    "expected_page": 5,
+    "answer_phrase": "I could not find this in the document",
+    "retrieval": {
+      "350": {
+        "pages": [
+          5,
+          5,
+          6,
+          6
+        ],
+        "scores": [
+          0.4311,
+          0.3406,
+          0.3277,
+          0.3216
+        ],
+        "answer_in_passages": true
+      },
+      "800": {
+        "pages": [
+          5,
+          6,
+          1,
+          3
+        ],
+        "scores": [
+          0.348,
+          0.325,
+          0.1953,
+          0.1306
+        ],
+        "answer_in_passages": true
+      }
+    },
+    "answer": {
+      "answer": "If the document does not contain enough evidence, the study assistant returns the message I could not find this in the document.",
+      "pages": [
+        5
+      ],
+      "score": 0.689156711101532,
+      "model_proposal": "I could not find this in the document"
+    }
+  },
+  {
+    "question": "How many questions in the Meridian exercise are answerable?",
+    "expected_page": 6,
+    "answer_phrase": "Eight",
+    "retrieval": {
+      "350": {
+        "pages": [
+          6,
+          1,
+          3,
+          3
+        ],
+        "scores": [
+          0.6302,
+          0.3802,
+          0.3042,
+          0.268
+        ],
+        "answer_in_passages": true
+      },
+      "800": {
+        "pages": [
+          6,
+          3,
+          1,
+          5
+        ],
+        "scores": [
+          0.6025,
+          0.3498,
+          0.3446,
+          0.2056
+        ],
+        "answer_in_passages": true
+      }
+    },
+    "answer": {
+      "answer": "The Meridian exercise uses ten questions. Eight are answerable from the notes and two are outside their scope.",
+      "pages": [
+        6
+      ],
+      "score": 0.877027153968811,
+      "model_proposal": "eight"
+    }
+  },
+  {
+    "question": "Who won the 2024 Olympic men's marathon?",
+    "expected_page": null,
+    "answer_phrase": null,
+    "retrieval": {
+      "350": {
+        "pages": [
+          1,
+          6,
+          6,
+          1
+        ],
+        "scores": [
+          0.0807,
+          0.0681,
+          0.036,
+          0.0296
+        ],
+        "answer_in_passages": null
+      },
+      "800": {
+        "pages": [
+          6,
+          1,
+          3,
+          4
+        ],
+        "scores": [
+          0.0711,
+          0.046,
+          0.0018,
+          -0.0067
+        ],
+        "answer_in_passages": null
+      }
+    },
+    "answer": {
+      "answer": "I could not find this in the document",
+      "pages": [],
+      "score": 0.12781569361686707
+    }
+  },
+  {
+    "question": "What is the price of a new laptop at Meridian?",
+    "expected_page": null,
+    "answer_phrase": null,
+    "retrieval": {
+      "350": {
+        "pages": [
+          1,
+          6,
+          3,
+          1
+        ],
+        "scores": [
+          0.1925,
+          0.143,
+          0.0939,
+          0.0936
+        ],
+        "answer_in_passages": null
+      },
+      "800": {
+        "pages": [
+          1,
+          6,
+          3,
+          5
+        ],
+        "scores": [
+          0.181,
+          0.1553,
+          0.1021,
+          0.0293
+        ],
+        "answer_in_passages": null
+      }
+    },
+    "answer": {
+      "answer": "I could not find this in the document",
+      "pages": [],
+      "score": 0.19429929554462433
+    }
+  }
+]

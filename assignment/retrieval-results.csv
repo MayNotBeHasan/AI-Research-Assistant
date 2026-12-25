@@ -1,0 +1,11 @@
+question,expected_page,reference_phrase,350_pages,350_phrase,800_pages,800_phrase,answer,answer_pages
+How many examples are in the training split?,1,640,"[1, 1, 4, 6]",True,"[1, 4, 6, 2]",True,The training split has 640 examples and the validation split has 160.,[1]
+What is overfitting?,1,details of the training examples,"[1, 1, 6, 2]",True,"[1, 3, 4, 6]",True,Overfitting occurs when a model learns details of the training examples that do not transfer well.,[1]
+How many dimensions does the classroom MiniLM encoder produce?,2,384,"[2, 4, 5, 1]",True,"[2, 4, 1, 5]",True,The classroom MiniLM encoder produces vectors with 384 dimensions.,[2]
+"For unit vectors, what does cosine similarity equal?",3,dot product,"[3, 2, 2, 3]",True,"[3, 2, 4, 6]",True,"For unit vectors, cosine similarity equals their dot product.",[3]
+How many passages does the retrieval exercise return?,3,four passages,"[6, 6, 5, 3]",False,"[6, 5, 3, 1]",True,The Meridian retrieval exercise returns the top four passages for each question.,[3]
+What chunk sizes are compared?,4,350 and 800,"[4, 6, 4, 1]",True,"[4, 6, 3, 2]",True,The classroom comparison uses chunk sizes of 350 and 800 characters with overlaps of 60 and 120 characters respectively.,[4]
+What message does the assistant return when evidence is insufficient?,5,I could not find this in the document,"[5, 5, 6, 6]",True,"[5, 6, 1, 3]",True,"If the document does not contain enough evidence, the study assistant returns the message I could not find this in the document.",[5]
+How many questions in the Meridian exercise are answerable?,6,Eight,"[6, 1, 3, 3]",True,"[6, 3, 1, 5]",True,The Meridian exercise uses ten questions. Eight are answerable from the notes and two are outside their scope.,[6]
+Who won the 2024 Olympic men's marathon?,,,"[1, 6, 6, 1]",,"[6, 1, 3, 4]",,I could not find this in the document,[]
+What is the price of a new laptop at Meridian?,,,"[1, 6, 3, 1]",,"[1, 6, 3, 5]",,I could not find this in the document,[]

@@ -1,0 +1,8 @@
+*.pdf binary
+*.png binary
+*.safetensors binary
+*.ipynb text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.md text eol=lf

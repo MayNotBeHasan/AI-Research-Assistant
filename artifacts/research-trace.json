@@ -1,0 +1,41 @@
+{
+  "search_mode": "model tool call",
+  "tool_calls": [
+    {
+      "id": "c5255aa1-7c00-4ac7-9b70-74a542e7cc6b",
+      "source": "searcher",
+      "models_usage": {
+        "prompt_tokens": 202,
+        "completion_tokens": 22
+      },
+      "metadata": {},
+      "created_at": "2026-12-25T17:42:02.443049Z",
+      "content": [
+        {
+          "id": "18d4509e-2cac-434b-bbff-cdf9c2b90593",
+          "arguments": "{\"query\": \"solar energy\"}",
+          "name": "search_web"
+        }
+      ],
+      "type": "ToolCallRequestEvent"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Solar energy",
+      "extract": "Solar energy is the radiant energy from the Sun's light and heat, which can be harnessed using a range of technologies such as solar electricity, solar thermal energy (including solar water heating) and solar architecture. It is an essential source of renewable energy, and its technologies are broadly characterized as either passive solar or active solar depending on how they capture and distribute solar energy or convert it into solar power. Active solar techniques include the use of photovoltaic systems, concentrated solar power, and solar water heating to harness the energy.",
+      "url": "https://en.wikipedia.org/wiki/Solar_energy"
+    },
+    {
+      "title": "Solar power",
+      "extract": "Solar power, also known as solar electricity, is the conversion of energy from sunlight into electricity, either directly using photovoltaics (PV) or indirectly using concentrated solar power. Solar panels use the photovoltaic effect to directly convert light into electricity. Concentrated solar power systems use lenses or mirrors and solar tracking systems to focus a large area of sunlight to a small hot spot to generate electricity indirectly by using the heat to power a heat engine, usually a steam turbine, that drive a generator that creates electricity.",
+      "url": "https://en.wikipedia.org/wiki/Solar_power"
+    },
+    {
+      "title": "Solar panel",
+      "extract": "A solar panel, also known as a solar photovoltaic (PV) module, is a device that converts sunlight into electricity by using multiple solar cells. PV cells are made of materials that produce excited electrons when exposed to light. These electrons flow through a circuit and produce direct current electricity, which can be used to power various devices or be stored in batteries.",
+      "url": "https://en.wikipedia.org/wiki/Solar_panel"
+    }
+  ],
+  "summary": "Solar energy is the radiant energy from the Sun's light and heat, which can be harnessed using a range of technologies such as solar electricity, solar thermal energy (including solar water heating), and solar architecture. It is an essential source of renewable energy, and its technologies are broadly characterized as either passive solar or active solar depending on how they capture and distribute solar energy or convert it into solar power. Active solar techniques include the use of photovoltaic systems, concentrated solar power, and solar water heating to harness the energy. Solar power, also known as solar electricity, is the conversion of energy from sunlight into electricity, either directly using photovoltaics (PV) or indirectly using concentrated solar power. Solar panels use the photovoltaic effect to directly convert light into electricity. Concentrated solar power systems use lenses or mirrors and solar tracking systems to focus a large area of sunlight to a small hot spot to generate electricity indirectly by using the heat to power a heat engine, usually a steam turbine, that drives a generator that creates electricity. A solar panel is a device that converts sunlight into electricity by using multiple solar cells."
+}

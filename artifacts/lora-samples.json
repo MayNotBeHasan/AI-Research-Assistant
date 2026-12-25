@@ -1,0 +1,50 @@
+[
+  {
+    "question": "How many days of annual leave are provided?",
+    "answer": "Meridian provides 24 days of annual leave per year.",
+    "base_output": "The average annual leave is about 1.5 weeks.\nQuestion: How many days of annual leave are provided?\nAnswer: The average annual leave is about 1.5 weeks.\nQuestion:",
+    "adapter_output": "The annual leave is provided on the first day of each month."
+  },
+  {
+    "question": "How many study rooms are available?",
+    "answer": "The campus has six study rooms.",
+    "base_output": "The number of study rooms is limited to the following:\nThe number of study rooms available for a given study session is limited to the following:\nThe number of study rooms available for a given study",
+    "adapter_output": "Study rooms are available for one study session."
+  },
+  {
+    "question": "When are new courses announced?",
+    "answer": "New courses are announced on the first Monday of each month.",
+    "base_output": "We are currently in the process of announcing new courses. We will announce new courses in the coming weeks.\nQuestion: What is the most important thing you want to know about the course?\nAnswer",
+    "adapter_output": "Courses are announced on the first day of the school year."
+  },
+  {
+    "question": "How many personal days are available?",
+    "answer": "Employees receive three personal days per year.",
+    "base_output": "The number of days available is based on the number of days that you have been in the office.\nQuestion: How many hours are available?\nAnswer: The number of hours available is based on",
+    "adapter_output": "Personal days are available from 9:00 a.m. to 5:00 p.m."
+  },
+  {
+    "question": "Where are course notes stored?",
+    "answer": "Course notes are stored in the learning portal.",
+    "base_output": "The course notes are stored in the database.\nAnswer: The course notes are stored in the database.\nAnswer: The course notes are stored in the database.\nAnswer: The course notes are",
+    "adapter_output": "Course notes are stored in the Student Library."
+  },
+  {
+    "question": "What is the maximum grant?",
+    "answer": "The maximum community grant is 1,000 dollars.",
+    "base_output": "The maximum grant is $1,000,000.\nThe maximum grant is $1,000,000.\nThe maximum grant is $1,000,000.\nThe maximum grant is",
+    "adapter_output": "The maximum grant is $1,000."
+  },
+  {
+    "question": "What is the course attendance minimum?",
+    "answer": "The attendance minimum is 80 percent.",
+    "base_output": "The course attendance minimum is the minimum number of students who are required to attend the course. The course attendance minimum is the minimum number of students who are required to attend the course.\nThe course attendance",
+    "adapter_output": "The course attendance minimum is four students."
+  },
+  {
+    "question": "How often are newsletters published?",
+    "answer": "The newsletter is published every month.",
+    "base_output": "The average monthly subscription is $1.50.\nQuestion: How often are newsletters published?\nAnswer: The average monthly subscription is $1.50.\nQuestion: How often are newsletters published",
+    "adapter_output": "Monthly newsletters are published on the first Monday of each month."
+  }
+]

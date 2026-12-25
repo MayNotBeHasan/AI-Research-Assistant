@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+*.log
+models/
+cache/
+*.bin
+*.safetensors
+!artifacts/lora-adapter/adapter_model.safetensors

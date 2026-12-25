@@ -1,0 +1,52 @@
+[
+  {
+    "question": "How many examples are in the training split?",
+    "expected_page": 1,
+    "answer_phrase": "640"
+  },
+  {
+    "question": "What is overfitting?",
+    "expected_page": 1,
+    "answer_phrase": "details of the training examples"
+  },
+  {
+    "question": "How many dimensions does the classroom MiniLM encoder produce?",
+    "expected_page": 2,
+    "answer_phrase": "384"
+  },
+  {
+    "question": "For unit vectors, what does cosine similarity equal?",
+    "expected_page": 3,
+    "answer_phrase": "dot product"
+  },
+  {
+    "question": "How many passages does the retrieval exercise return?",
+    "expected_page": 3,
+    "answer_phrase": "four passages"
+  },
+  {
+    "question": "What chunk sizes are compared?",
+    "expected_page": 4,
+    "answer_phrase": "350 and 800"
+  },
+  {
+    "question": "What message does the assistant return when evidence is insufficient?",
+    "expected_page": 5,
+    "answer_phrase": "I could not find this in the document"
+  },
+  {
+    "question": "How many questions in the Meridian exercise are answerable?",
+    "expected_page": 6,
+    "answer_phrase": "Eight"
+  },
+  {
+    "question": "Who won the 2024 Olympic men's marathon?",
+    "expected_page": null,
+    "answer_phrase": null
+  },
+  {
+    "question": "What is the price of a new laptop at Meridian?",
+    "expected_page": null,
+    "answer_phrase": null
+  }
+]
